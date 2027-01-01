@@ -1,0 +1,61 @@
+query_id,need_id,language,query,correct_article_no,split,query_normalized
+OM-Q001,N001,Oromo,Akkaataa kamiin lammii Itoophiyaa ta'uun ni danda'ama?,6,train,Akkaataa kamiin lammii Itoophiyaa ta'uun ni danda'ama?
+OM-Q002,N002,Oromo,Seerri Heera kana faallessu fudhatama qabaa?,9,train,Seerri Heera kana faallessu fudhatama qabaa?
+OM-Q003,N003,Oromo,Itoophiyaan amantii mootummaa qabdii?,11,train,Itoophiyaan amantii mootummaa qabdii?
+OM-Q004,N004,Oromo,Qondaalonni mootummaa hojii isaaniitiif itti gaafatamoo dha?,12,train,Qondaalonni mootummaa hojii isaaniitiif itti gaafatamoo dha?
+OM-Q005,N005,Oromo,Itoophiyaa keessatti namni adabbii du'aatiin adabamuu danda'aa?,15,train,Itoophiyaa keessatti namni adabbii du'aatiin adabamuu danda'aa?
+OM-Q006,N006,Oromo,Poolisiin sababa seeraa malee nama hidhuu danda'aa?,17,train,Poolisiin sababa seeraa malee nama hidhuu danda'aa?
+OM-Q007,N007,Oromo,Erga poolisiin na qabee booda mirgoota maalii qaba?,19,train,Erga poolisiin na qabee booda mirgoota maalii qaba?
+OM-Q008,N008,Oromo,Yoon himatame ofii koo akkamittan ittisa?,20,train,Yoon himatame ofii koo akkamittan ittisa?
+OM-Q009,N009,Oromo,Seera duratti namni hundi walqixaa?,25,train,Seera duratti namni hundi walqixaa?
+OM-Q010,N010,Oromo,Poolisiin hayyama seeraa malee mana koo ykn bilbila koo sakatta'uu danda'aa?,26,train,Poolisiin hayyama seeraa malee mana koo ykn bilbila koo sakatta'uu danda'aa?
+OM-Q011,N011,Oromo,"Amantii koo filachuu, jijjiiruu ykn hordofuu nan danda'aa?",27,train,"Amantii koo filachuu, jijjiiruu ykn hordofuu nan danda'aa?"
+OM-Q012,N012,Oromo,Yaada koo bilisaan dubbachuu ykn barreessuu nan danda'aa?,29,train,Yaada koo bilisaan dubbachuu ykn barreessuu nan danda'aa?
+OM-Q013,N013,Oromo,Hiriira nagaa baasuun hayyamamaa?,30,train,Hiriira nagaa baasuun hayyamamaa?
+OM-Q014,N014,Oromo,Naannoo biraa deemeen jiraachuu fi hojjechuu nan danda'aa?,32,train,Naannoo biraa deemeen jiraachuu fi hojjechuu nan danda'aa?
+OM-Q015,N015,Oromo,Namni fedhii isaa malee akka fuudhu ykn heerumu dirqisiifamuu danda'aa?,34,train,Namni fedhii isaa malee akka fuudhu ykn heerumu dirqisiifamuu danda'aa?
+OM-Q016,N016,Oromo,Dubartoonni Heera kana keessatti mirgootaa fi eegumsa maalii qabu?,35,train,Dubartoonni Heera kana keessatti mirgootaa fi eegumsa maalii qabu?
+OM-Q017,N017,Oromo,Daa'imman mirgoota maalii qabu?,36,train,Daa'imman mirgoota maalii qabu?
+OM-Q018,N018,Oromo,Itoophiyaa keessatti sagalee kennuuf umuriin meeqa ta'uu qaba?,38,train,Itoophiyaa keessatti sagalee kennuuf umuriin meeqa ta'uu qaba?
+OM-Q019,N019,Oromo,Itoophiyaa keessatti lafti qabeenya eenyuuti?,40,train,Itoophiyaa keessatti lafti qabeenya eenyuuti?
+OM-Q020,N020,Oromo,Mootummaan tajaajila fayyaa fi barnootaa ummataaf dhiyeessuuf dirqama maalii qaba?,41,train,Mootummaan tajaajila fayyaa fi barnootaa ummataaf dhiyeessuuf dirqama maalii qaba?
+OM-Q021,N021,Oromo,Namni mana hidhaa jiru mirgoota maalii qaba?,21,validation,Namni mana hidhaa jiru mirgoota maalii qaba?
+OM-Q022,N022,Oromo,Gochaan yeroo raawwatame yakka hin turreef booda na adabuu danda'uu?,22,validation,Gochaan yeroo raawwatame yakka hin turreef booda na adabuu danda'uu?
+OM-Q023,N023,Oromo,Yakka tokko irratti murtiin erga kennamee booda irra deebi'anii na himachuu danda'uu?,23,validation,Yakka tokko irratti murtiin erga kennamee booda irra deebi'anii na himachuu danda'uu?
+OM-Q024,N024,Oromo,Namni ulfinaa fi maqaan gaariin isaa akka eegamuuf mirga qaba?,24,validation,Namni ulfinaa fi maqaan gaariin isaa akka eegamuuf mirga qaba?
+OM-Q025,N025,Oromo,Fedhii kootiin waldaa ykn dhaabbata hundeessuu nan danda'aa?,31,validation,Fedhii kootiin waldaa ykn dhaabbata hundeessuu nan danda'aa?
+OM-Q026,N026,Oromo,Lammummaa koo fedhii koo malee na mulquu danda'uu?,33,validation,Lammummaa koo fedhii koo malee na mulquu danda'uu?
+OM-Q027,N027,Oromo,Dhimma koo haqaaf mana murtiitti dhiyeessuu nan danda'aa?,37,validation,Dhimma koo haqaaf mana murtiitti dhiyeessuu nan danda'aa?
+OM-Q028,N028,Oromo,Hojjetaan sa'aatii hojii fi boqonnaa irratti mirga maalii qaba?,42,validation,Hojjetaan sa'aatii hojii fi boqonnaa irratti mirga maalii qaba?
+OM-Q029,N029,Oromo,Murtiin misoomaa hawaasa tuqu yoo murtaa'u namoonni hirmaachuu danda'uu?,43,validation,Murtiin misoomaa hawaasa tuqu yoo murtaa'u namoonni hirmaachuu danda'uu?
+OM-Q030,N030,Oromo,Sababa pirojektii mootummaatiin mana ykn lafa koo irraa yoon buqqa'e beenyaan naaf kafalamaa?,44,validation,Sababa pirojektii mootummaatiin mana ykn lafa koo irraa yoon buqqa'e beenyaan naaf kafalamaa?
+OM-Q031,N031,Oromo,Daangaan Naannolee maal irratti hundaa'ee murtaa'a?,46,validation,Daangaan Naannolee maal irratti hundaa'ee murtaa'a?
+OM-Q032,N032,Oromo,Naannolee lama gidduutti falmiin daangaa yoo ka'e eenyutu murteessa?,48,validation,Naannolee lama gidduutti falmiin daangaa yoo ka'e eenyutu murteessa?
+OM-Q033,N033,Oromo,Oromiyaan Finfinnee irratti faayidaa addaa maalii qabdii?,49,validation,Oromiyaan Finfinnee irratti faayidaa addaa maalii qabdii?
+OM-Q034,N034,Oromo,Aangoon Mootummaa Federaalaa fi Naannoo akkamitti qoodama?,50,validation,Aangoon Mootummaa Federaalaa fi Naannoo akkamitti qoodama?
+OM-Q035,N035,Oromo,Mootummaan Naannoo ofiin aangoo maal fa'a qaba?,52,validation,Mootummaan Naannoo ofiin aangoo maal fa'a qaba?
+OM-Q036,N036,Oromo,Afaan hojii Mootummaa Federaalaa maali dha?,5,test,Afaan hojii Mootummaa Federaalaa maali dha?
+OM-Q037,N037,Oromo,Itoophiyaa keessatti abbaan aangoo olaanaa eenyu?,8,test,Itoophiyaa keessatti abbaan aangoo olaanaa eenyu?
+OM-Q038,N038,Oromo,Mirgootni namoomaa nama irraa mulqamuu danda'uu?,10,test,Mirgootni namoomaa nama irraa mulqamuu danda'uu?
+OM-Q039,N039,Oromo,Qaamonni mirgoota Heera kanaa kabajuu fi hojiirra oolchuuf dirqama qaban eenyu fa'a?,13,test,Qaamonni mirgoota Heera kanaa kabajuu fi hojiirra oolchuuf dirqama qaban eenyu fa'a?
+OM-Q040,N040,Oromo,Namni kamiyyuu mirga nageenya qaamaa fi bilisummaa qabaa?,14,test,Namni kamiyyuu mirga nageenya qaamaa fi bilisummaa qabaa?
+OM-Q041,N041,Oromo,Namni kamiyyuu qaama isaa irratti miidhaan akka ga'u taasifamuu danda'aa?,16,test,Namni kamiyyuu qaama isaa irratti miidhaan akka ga'u taasifamuu danda'aa?
+OM-Q042,N042,Oromo,Nama humnaan hojjechiisuu ykn garbummaan qabuun hayyamamaa?,18,test,Nama humnaan hojjechiisuu ykn garbummaan qabuun hayyamamaa?
+OM-Q043,N043,Oromo,Yakki cimaan namummaa irratti raawwatamu yeroo darbuun ni dhorkamaa?,28,test,Yakki cimaan namummaa irratti raawwatamu yeroo darbuun ni dhorkamaa?
+OM-Q044,N044,Oromo,Sablammiin tokko Itoophiyaa irraa adda ba'uu ni danda'aa?,39,test,Sablammiin tokko Itoophiyaa irraa adda ba'uu ni danda'aa?
+OM-Q045,N045,Oromo,Itoophiyaan sirna mootummaa akkamii qabdii?,45,test,Itoophiyaan sirna mootummaa akkamii qabdii?
+OM-Q046,N046,Oromo,"Itoophiyaa keessatti Naannolee meeqatu jiru, eenyu fa'a?",47,test,"Itoophiyaa keessatti Naannolee meeqatu jiru, eenyu fa'a?"
+OM-Q047,N047,Oromo,Itti gaafatamummaa gurguddoo Mootummaa Federaalaa maali dha?,51,test,Itti gaafatamummaa gurguddoo Mootummaa Federaalaa maali dha?
+OM-Q048,N048,Oromo,Manneen Maree Federaalaa lamaan Itoophiyaa maal jedhamu?,53,test,Manneen Maree Federaalaa lamaan Itoophiyaa maal jedhamu?
+OM-Q049,N049,Oromo,Manni Maree Bakka Bu'oota Ummataa aangoo maal fa'a qaba?,55,test,Manni Maree Bakka Bu'oota Ummataa aangoo maal fa'a qaba?
+OM-Q050,N050,Oromo,Manni Maree Federeeshinii hojii maal hojjeta?,62,test,Manni Maree Federeeshinii hojii maal hojjeta?
+OM-Q051,N051,Oromo,Itoophiyaa keessatti hogganaan biyyaa eenyu?,69,test,Itoophiyaa keessatti hogganaan biyyaa eenyu?
+OM-Q052,N052,Oromo,"Pireezidaantiin akkamitti filatama, waggaa meeqaaf hojjeta?",70,test,"Pireezidaantiin akkamitti filatama, waggaa meeqaaf hojjeta?"
+OM-Q053,N053,Oromo,Aangoo fi itti gaafatamummaan gurguddaan Muummee Ministiraa maali dha?,74,test,Aangoo fi itti gaafatamummaan gurguddaan Muummee Ministiraa maali dha?
+OM-Q054,N054,Oromo,Manni Maree Ministirootaa hojii maal hojjeta?,77,test,Manni Maree Ministirootaa hojii maal hojjeta?
+OM-Q055,N055,Oromo,Mootummaan murtii manneen murtii keessa seenuu danda'aa?,78,test,Mootummaan murtii manneen murtii keessa seenuu danda'aa?
+OM-Q056,N056,Oromo,Abbootiin seeraa ajaja qondaaltota mootummaatiin murteessuu qabuu?,79,test,Abbootiin seeraa ajaja qondaaltota mootummaatiin murteessuu qabuu?
+OM-Q057,N057,Oromo,Dhimmoota Federaalaa fi Naannoo irratti aangoo murtii xumuraa kan qaban manneen murtii kam fa'a?,80,test,Dhimmoota Federaalaa fi Naannoo irratti aangoo murtii xumuraa kan qaban manneen murtii kam fa'a?
+OM-Q058,N058,Oromo,Falmiin hiikkaa Heeraa yoo ka'e eenyutu murteessa?,83,test,Falmiin hiikkaa Heeraa yoo ka'e eenyutu murteessa?
+OM-Q059,N059,Oromo,Mootummaan tajaajila bu'uuraa maal fa'a ummataaf dhiyeessuu qaba?,90,test,Mootummaan tajaajila bu'uuraa maal fa'a ummataaf dhiyeessuu qaba?
+OM-Q060,N060,Oromo,Haala akkamii keessatti labsiin yeroo hatattamaa labsamuu danda'a?,93,test,Haala akkamii keessatti labsiin yeroo hatattamaa labsamuu danda'a?
